@@ -1,0 +1,63 @@
+{
+  "orderRef": "HM-1043",
+  "model": "Claude (via Claude Code CLI)",
+  "extractedAt": "2026-12-16T23:27:54.115Z",
+  "claims": [
+    {
+      "field": "paintColour",
+      "value": "clay-pink",
+      "quote": "Clay Pink for sure!",
+      "messageId": "m1",
+      "confidence": "high"
+    },
+    {
+      "field": "widthMm",
+      "value": 550,
+      "quote": "Unit 550mm wide",
+      "messageId": "m2",
+      "confidence": "high"
+    },
+    {
+      "field": "depthMm",
+      "value": 400,
+      "quote": "400mm deep",
+      "messageId": "m2",
+      "confidence": "high"
+    },
+    {
+      "field": "paintColour",
+      "value": "clay-pink",
+      "quote": "Clay Pink",
+      "messageId": "m2",
+      "confidence": "high"
+    },
+    {
+      "field": "stoneTop",
+      "value": "white-quartz",
+      "quote": "White quartz top",
+      "messageId": "m2",
+      "confidence": "high"
+    },
+    {
+      "field": "basin",
+      "value": "ellis-500",
+      "quote": "Ellis 500 undermount basin",
+      "messageId": "m2",
+      "confidence": "high"
+    },
+    {
+      "field": "taps",
+      "value": "hale-mono-brass",
+      "quote": "Hale mono mixer in brass",
+      "messageId": "m2",
+      "confidence": "high"
+    },
+    {
+      "field": "waste",
+      "value": "click-slotted-brass",
+      "quote": "Slotted brass waste",
+      "messageId": "m2",
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "orderRef": "HM-1044",
+  "model": "Claude (via Claude Code CLI)",
+  "extractedAt": "2026-12-16T23:28:01.692Z",
+  "claims": [
+    {
+      "field": "widthMm",
+      "value": 1200,
+      "quote": "1200 vanity",
+      "messageId": "m1",
+      "confidence": "high"
+    },
+    {
+      "field": "depthMm",
+      "value": 500,
+      "quote": "500 deep",
+      "messageId": "m1",
+      "confidence": "high"
+    },
+    {
+      "field": "stoneTop",
+      "value": "honed-limestone",
+      "quote": "Liked the honed limestone",
+      "messageId": "m1",
+      "confidence": "high"
+    },
+    {
+      "field": "stoneTop",
+      "value": "white-quartz",
+      "quote": "We've gone for quartz in the end",
+      "messageId": "m2",
+      "confidence": "high"
+    },
+    {
+      "field": "paintColour",
+      "value": "marsh-green",
+      "quote": "thinks green",
+      "messageId": "m1",
+      "confidence": "low"
+    },
+    {
+      "field": "paintColour",
+      "value": "clay-pink",
+      "quote": "maybe pink",
+      "messageId": "m1",
+      "confidence": "low"
+    },
+    {
+      "field": "taps",
+      "value": "hale-wall-brass",
+      "quote": "Wants wall-mounted brass taps",
+      "messageId": "m1",
+      "confidence": "high"
+    }
+  ]
+}

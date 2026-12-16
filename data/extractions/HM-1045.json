@@ -1,0 +1,56 @@
+{
+  "orderRef": "HM-1045",
+  "model": "Claude (via Claude Code CLI)",
+  "extractedAt": "2026-12-16T23:28:09.540Z",
+  "claims": [
+    {
+      "field": "widthMm",
+      "value": 1400,
+      "quote": "1400mm wide",
+      "messageId": "m1",
+      "confidence": "high"
+    },
+    {
+      "field": "depthMm",
+      "value": 460,
+      "quote": "460mm deep",
+      "messageId": "m1",
+      "confidence": "high"
+    },
+    {
+      "field": "paintColour",
+      "value": "pebble-grey",
+      "quote": "painted Pebble Grey",
+      "messageId": "m1",
+      "confidence": "high"
+    },
+    {
+      "field": "stoneTop",
+      "value": "honed-limestone",
+      "quote": "honed limestone top",
+      "messageId": "m1",
+      "confidence": "high"
+    },
+    {
+      "field": "basin",
+      "value": "orla-450",
+      "quote": "Orla 450 countertop basin",
+      "messageId": "m1",
+      "confidence": "high"
+    },
+    {
+      "field": "taps",
+      "value": "hale-3h-chrome",
+      "quote": "the chrome three-hole mixer",
+      "messageId": "m1",
+      "confidence": "high"
+    },
+    {
+      "field": "waste",
+      "value": "click-slotted-chrome",
+      "quote": "slotted chrome waste",
+      "messageId": "m1",
+      "confidence": "high"
+    }
+  ]
+}

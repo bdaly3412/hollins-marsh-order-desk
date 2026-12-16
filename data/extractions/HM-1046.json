@@ -1,0 +1,21 @@
+{
+  "orderRef": "HM-1046",
+  "model": "Claude (via Claude Code CLI)",
+  "extractedAt": "2026-12-16T23:28:16.311Z",
+  "claims": [
+    {
+      "field": "widthMm",
+      "value": 1200,
+      "quote": "1200 vanity",
+      "messageId": "m1",
+      "confidence": "low"
+    },
+    {
+      "field": "paintColour",
+      "value": "ink-blue",
+      "quote": "in blue",
+      "messageId": "m1",
+      "confidence": "low"
+    }
+  ]
+}

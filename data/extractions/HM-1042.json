@@ -1,0 +1,56 @@
+{
+  "orderRef": "HM-1042",
+  "model": "Claude (via Claude Code CLI)",
+  "extractedAt": "2026-12-16T23:27:46.733Z",
+  "claims": [
+    {
+      "field": "widthMm",
+      "value": 800,
+      "quote": "800 wide",
+      "messageId": "m1",
+      "confidence": "high"
+    },
+    {
+      "field": "paintColour",
+      "value": "ink-blue",
+      "quote": "Ink Blue",
+      "messageId": "m1",
+      "confidence": "high"
+    },
+    {
+      "field": "stoneTop",
+      "value": "nero-marquina",
+      "quote": "Black marble top",
+      "messageId": "m1",
+      "confidence": "high"
+    },
+    {
+      "field": "depthMm",
+      "value": 500,
+      "quote": "500 deep",
+      "messageId": "m3",
+      "confidence": "high"
+    },
+    {
+      "field": "basin",
+      "value": "orla-600",
+      "quote": "Countertop basin, the bigger one",
+      "messageId": "m3",
+      "confidence": "high"
+    },
+    {
+      "field": "taps",
+      "value": "hale-3h-chrome",
+      "quote": "Chrome 3 hole taps",
+      "messageId": "m3",
+      "confidence": "high"
+    },
+    {
+      "field": "widthMm",
+      "value": 1000,
+      "quote": "1000mm not 800",
+      "messageId": "m4",
+      "confidence": "high"
+    }
+  ]
+}

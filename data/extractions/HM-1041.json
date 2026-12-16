@@ -1,0 +1,56 @@
+{
+  "orderRef": "HM-1041",
+  "model": "Claude (via Claude Code CLI)",
+  "extractedAt": "2026-12-16T23:27:38.673Z",
+  "claims": [
+    {
+      "field": "widthMm",
+      "value": 800,
+      "quote": "we'd like the unit 800mm wide",
+      "messageId": "m1",
+      "confidence": "high"
+    },
+    {
+      "field": "depthMm",
+      "value": 460,
+      "quote": "the standard 460mm deep",
+      "messageId": "m1",
+      "confidence": "high"
+    },
+    {
+      "field": "paintColour",
+      "value": "marsh-green",
+      "quote": "Marsh Green",
+      "messageId": "m1",
+      "confidence": "high"
+    },
+    {
+      "field": "stoneTop",
+      "value": "carrara-marble",
+      "quote": "Carrara marble top",
+      "messageId": "m1",
+      "confidence": "high"
+    },
+    {
+      "field": "basin",
+      "value": "ellis-500",
+      "quote": "the Ellis undermount 500 please",
+      "messageId": "m3",
+      "confidence": "high"
+    },
+    {
+      "field": "taps",
+      "value": "hale-mono-brass",
+      "quote": "brushed brass mono mixer",
+      "messageId": "m3",
+      "confidence": "high"
+    },
+    {
+      "field": "waste",
+      "value": "click-slotted-brass",
+      "quote": "Yes that's fine",
+      "messageId": "m5",
+      "confidence": "high"
+    }
+  ]
+}
