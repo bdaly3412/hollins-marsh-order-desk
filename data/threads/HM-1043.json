@@ -1,0 +1,12 @@
+{
+  "orderRef": "HM-1043",
+  "customer": "Olivia Brennan",
+  "partner": { "name": "Studio Fenwick", "contact": "Anna Fenwick" },
+  "postcode": "SW4 7DA",
+  "messages": [
+    { "id": "m1", "channel": "instagram", "from": "customer", "author": "Olivia Brennan", "sentAt": "2026-11-06T13:20:00Z",
+      "text": "Hi, my designer Anna at Studio Fenwick is sorting the details with you but I just wanted to say I LOVE the pink. Clay Pink for sure!" },
+    { "id": "m2", "channel": "email", "from": "partner", "author": "Anna Fenwick", "sentAt": "2026-11-07T09:45:00Z",
+      "text": "Hi Ellie,\n\nDetails for Olivia Brennan's cloakroom:\n- Unit 550mm wide x 400mm deep\n- Clay Pink\n- White quartz top\n- Ellis 500 undermount basin\n- Hale mono mixer in brass\n- Slotted brass waste\n\nThe space is tight so please keep it to 550. Our usual terms apply.\n\nThanks,\nAnna" }
+  ]
+}

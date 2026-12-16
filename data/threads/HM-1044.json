@@ -1,0 +1,12 @@
+{
+  "orderRef": "HM-1044",
+  "customer": "Mark Ellison",
+  "partner": null,
+  "postcode": "HG1 2RE",
+  "messages": [
+    { "id": "m1", "channel": "phone", "from": "team", "author": "Sam (H&M)", "sentAt": "2026-11-09T11:00:00Z",
+      "text": "Call notes: Mark rang about a 1200 vanity for the main bathroom, 500 deep. Liked the honed limestone, maybe quartz. Colour: thinks green, maybe pink, checking with his wife. Wants wall-mounted brass taps, plumber has already put the pipes in the wall." },
+    { "id": "m2", "channel": "email", "from": "customer", "author": "Mark Ellison", "sentAt": "2026-11-10T07:50:00Z",
+      "text": "Morning Sam,\n\nGood to speak yesterday. We've gone for quartz in the end. Still arguing about the colour!\n\nMark" }
+  ]
+}

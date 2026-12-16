@@ -1,0 +1,10 @@
+{
+  "orderRef": "HM-1046",
+  "customer": "Daniel Okafor",
+  "partner": null,
+  "postcode": "",
+  "messages": [
+    { "id": "m1", "channel": "instagram", "from": "customer", "author": "Daniel Okafor", "sentAt": "2026-11-12T22:03:00Z",
+      "text": "hey do you do a 1200 vanity in blue? what's the lead time" }
+  ]
+}

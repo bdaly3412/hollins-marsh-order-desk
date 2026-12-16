@@ -1,0 +1,16 @@
+{
+  "orderRef": "HM-1042",
+  "customer": "Gemma Reid",
+  "partner": null,
+  "postcode": "LS8 2QT",
+  "messages": [
+    { "id": "m1", "channel": "instagram", "from": "customer", "author": "Gemma Reid", "sentAt": "2026-11-04T19:41:00Z",
+      "text": "Hi! Saw your vanity on here, it's gorgeous. Can we get one 800 wide in Ink Blue? Black marble top please x" },
+    { "id": "m2", "channel": "whatsapp", "from": "team", "author": "Ellie (H&M)", "sentAt": "2026-11-05T09:02:00Z",
+      "text": "Hi Gemma, it's Ellie from Hollins & Marsh, moving us over to WhatsApp as promised. Yes we can do that. What depth would you like, and have you picked a basin and taps?" },
+    { "id": "m3", "channel": "whatsapp", "from": "customer", "author": "Gemma Reid", "sentAt": "2026-11-05T21:15:00Z",
+      "text": "500 deep. Countertop basin, the bigger one. Chrome 3 hole taps" },
+    { "id": "m4", "channel": "whatsapp", "from": "customer", "author": "Gemma Reid", "sentAt": "2026-11-08T11:30:00Z",
+      "text": "Tom measured again 🙈 it's actually 1000mm not 800, sorry!!" }
+  ]
+}

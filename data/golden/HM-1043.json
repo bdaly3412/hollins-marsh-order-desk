@@ -1,0 +1,12 @@
+{
+  "orderRef": "HM-1043",
+  "fields": {
+    "widthMm": { "status": "known", "value": 550 },
+    "depthMm": { "status": "known", "value": 400 },
+    "paintColour": { "status": "known", "value": "clay-pink" },
+    "stoneTop": { "status": "known", "value": "white-quartz" },
+    "basin": { "status": "known", "value": "ellis-500" },
+    "taps": { "status": "known", "value": "hale-mono-brass" },
+    "waste": { "status": "known", "value": "click-slotted-brass" }
+  }
+}

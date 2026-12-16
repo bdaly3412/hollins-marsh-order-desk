@@ -1,0 +1,12 @@
+{
+  "orderRef": "HM-1045",
+  "fields": {
+    "widthMm": { "status": "known", "value": 1400 },
+    "depthMm": { "status": "known", "value": 460 },
+    "paintColour": { "status": "known", "value": "pebble-grey" },
+    "stoneTop": { "status": "known", "value": "honed-limestone" },
+    "basin": { "status": "known", "value": "orla-450" },
+    "taps": { "status": "known", "value": "hale-3h-chrome" },
+    "waste": { "status": "known", "value": "click-slotted-chrome" }
+  }
+}

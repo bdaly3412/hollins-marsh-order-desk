@@ -1,0 +1,12 @@
+{
+  "orderRef": "HM-1041",
+  "fields": {
+    "widthMm": { "status": "known", "value": 800 },
+    "depthMm": { "status": "known", "value": 460 },
+    "paintColour": { "status": "known", "value": "marsh-green" },
+    "stoneTop": { "status": "known", "value": "carrara-marble" },
+    "basin": { "status": "known", "value": "ellis-500" },
+    "taps": { "status": "known", "value": "hale-mono-brass" },
+    "waste": { "status": "known", "value": "click-slotted-brass" }
+  }
+}

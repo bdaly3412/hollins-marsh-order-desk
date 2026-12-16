@@ -1,0 +1,12 @@
+{
+  "orderRef": "HM-1046",
+  "fields": {
+    "widthMm": { "status": "unclear", "value": 1200 },
+    "depthMm": { "status": "missing", "value": null },
+    "paintColour": { "status": "unclear", "value": "ink-blue" },
+    "stoneTop": { "status": "missing", "value": null },
+    "basin": { "status": "missing", "value": null },
+    "taps": { "status": "missing", "value": null },
+    "waste": { "status": "missing", "value": null }
+  }
+}

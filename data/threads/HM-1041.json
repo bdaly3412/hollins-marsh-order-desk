@@ -1,0 +1,18 @@
+{
+  "orderRef": "HM-1041",
+  "customer": "Priya Shah",
+  "partner": null,
+  "postcode": "BS6 5AB",
+  "messages": [
+    { "id": "m1", "channel": "email", "from": "customer", "author": "Priya Shah", "sentAt": "2026-11-02T10:12:00Z",
+      "text": "Hello,\n\nWe're redoing our en-suite and love the Ashby vanity. The gap is 800mm wall to wall, so we'd like the unit 800mm wide and the standard 460mm deep. We'd like it in Marsh Green with a Carrara marble top.\n\nCould you send a price?\n\nThanks,\nPriya" },
+    { "id": "m2", "channel": "email", "from": "team", "author": "Ellie (H&M)", "sentAt": "2026-11-02T14:30:00Z",
+      "text": "Hi Priya,\n\nLovely choice. Which basin and taps did you have in mind? With Carrara most people go for the Ellis undermount.\n\nEllie" },
+    { "id": "m3", "channel": "email", "from": "customer", "author": "Priya Shah", "sentAt": "2026-11-03T08:05:00Z",
+      "text": "Morning Ellie, yes the Ellis undermount 500 please, with the brushed brass mono mixer." },
+    { "id": "m4", "channel": "email", "from": "team", "author": "Ellie (H&M)", "sentAt": "2026-11-03T09:20:00Z",
+      "text": "Perfect. The Ellis has an overflow, so it'll need the slotted brass waste to match your taps. Is that ok?" },
+    { "id": "m5", "channel": "email", "from": "customer", "author": "Priya Shah", "sentAt": "2026-11-03T12:41:00Z",
+      "text": "Yes that's fine, thank you!" }
+  ]
+}

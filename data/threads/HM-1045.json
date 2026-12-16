@@ -1,0 +1,10 @@
+{
+  "orderRef": "HM-1045",
+  "customer": "Hannah Cole",
+  "partner": null,
+  "postcode": "BA1 5LP",
+  "messages": [
+    { "id": "m1", "channel": "email", "from": "customer", "author": "Hannah Cole", "sentAt": "2026-11-10T16:22:00Z",
+      "text": "Hi there,\n\nI'd like to order a vanity unit for our family bathroom: 1400mm wide, 460mm deep, painted Pebble Grey, with a honed limestone top and the Orla 450 countertop basin. Taps: the chrome three-hole mixer, with a slotted chrome waste.\n\nCan you let me know price and lead time?\n\nHannah" }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "orderRef": "HM-1044",
+  "fields": {
+    "widthMm": { "status": "known", "value": 1200 },
+    "depthMm": { "status": "known", "value": 500 },
+    "paintColour": { "status": "unclear", "value": null },
+    "stoneTop": { "status": "known", "value": "white-quartz" },
+    "basin": { "status": "missing", "value": null },
+    "taps": { "status": "known", "value": "hale-wall-brass" },
+    "waste": { "status": "missing", "value": null }
+  }
+}

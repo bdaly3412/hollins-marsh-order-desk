@@ -1,0 +1,12 @@
+{
+  "orderRef": "HM-1042",
+  "fields": {
+    "widthMm": { "status": "known", "value": 1000 },
+    "depthMm": { "status": "known", "value": 500 },
+    "paintColour": { "status": "known", "value": "ink-blue" },
+    "stoneTop": { "status": "known", "value": "nero-marquina" },
+    "basin": { "status": "known", "value": "orla-600" },
+    "taps": { "status": "known", "value": "hale-3h-chrome" },
+    "waste": { "status": "missing", "value": null }
+  }
+}
