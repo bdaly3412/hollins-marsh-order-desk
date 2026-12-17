@@ -2,7 +2,7 @@
 
 A prototype I built for Sam at Hollins & Marsh. It reads customer conversations, pulls out the made-to-measure spec with the exact words as evidence, and lets the team confirm it before anything gets made.
 
-**Live demo:** _to be added once it's deployed_ · **Video:** _to be added once it's recorded_
+**Live demo:** https://hollins-marsh-order-desk.vercel.app · **Video:** _to be added once it's recorded_
 
 ![The order desk, with seven made-up orders and what each is waiting on](docs/images/01-order-desk.png)
 
