@@ -1,0 +1,49 @@
+{
+  "orderRef": "HM-1047",
+  "model": "Claude (via Claude Code CLI)",
+  "extractedAt": "2026-12-17T03:28:01.413Z",
+  "claims": [
+    {
+      "field": "widthMm",
+      "value": 740,
+      "quote": "740 is perfect",
+      "messageId": "m3",
+      "confidence": "high"
+    },
+    {
+      "field": "depthMm",
+      "value": 400,
+      "quote": "400 deep I reckon",
+      "messageId": "m1",
+      "confidence": "high"
+    },
+    {
+      "field": "depthMm",
+      "value": 460,
+      "quote": "go back to the standard depth",
+      "messageId": "m7",
+      "confidence": "high"
+    },
+    {
+      "field": "basin",
+      "value": "orla-450",
+      "quote": "B please",
+      "messageId": "m5",
+      "confidence": "high"
+    },
+    {
+      "field": "taps",
+      "value": "hale-wall-brass",
+      "quote": "wall-mounted brass if my plumber can move the pipes",
+      "messageId": "m5",
+      "confidence": "low"
+    },
+    {
+      "field": "taps",
+      "value": "hale-mono-brass",
+      "quote": "otherwise the brass mono mixer",
+      "messageId": "m5",
+      "confidence": "low"
+    }
+  ]
+}
