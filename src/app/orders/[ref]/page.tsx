@@ -2,6 +2,8 @@ import { notFound } from 'next/navigation';
 import { OrderView } from '@/components/OrderView';
 import { listOrderRefs, loadOrder } from '@/lib/orders';
 
+export const instant = false;
+
 export function generateStaticParams() {
   return listOrderRefs().map((ref) => ({ ref }));
 }

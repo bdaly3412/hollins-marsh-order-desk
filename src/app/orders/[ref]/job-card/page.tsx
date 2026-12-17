@@ -2,6 +2,8 @@ import { notFound } from 'next/navigation';
 import { JobCard } from '@/components/JobCard';
 import { listOrderRefs, loadOrder } from '@/lib/orders';
 
+export const instant = false;
+
 export function generateStaticParams() {
   return listOrderRefs().map((ref) => ({ ref }));
 }
