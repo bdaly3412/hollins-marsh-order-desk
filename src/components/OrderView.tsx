@@ -44,16 +44,21 @@ export function OrderView({ order }: { order: OrderData }) {
             <ul className="divide-y divide-stone-200 rounded-lg bg-white px-4 ring-1 ring-stone-300">
               {FIELD_KEYS.map((field) => {
                 const s = spec[field];
+                const now = formatValue(field, s.value);
+                const earlier = [...new Set(s.history.slice(0, -1).map((c) => formatValue(field, c.value)))].filter((v) => v !== now);
                 return (
                   <li key={field} className="py-3">
                     <div className="flex items-center justify-between gap-3">
                       <div>
                         <p className="text-xs uppercase tracking-wide text-stone-600">{FIELD_LABELS[field]}</p>
-                        <p className="font-medium">{formatValue(field, s.value)}</p>
+                        <p className={s.status === 'unclear' ? 'font-medium italic text-stone-600' : 'font-medium'}>
+                          {s.status === 'unclear' && s.value !== null ? 'Maybe: ' : ''}
+                          {formatValue(field, s.value)}
+                        </p>
                       </div>
                       <div className="flex items-center gap-2">
                         <StatusBadge status={s.status} />
-                        {s.value !== null && s.status !== 'confirmed' && (
+                        {s.value !== null && s.status !== 'confirmed' && s.status !== 'unclear' && (
                           <button
                             onClick={() => confirm(ref, field, s.value!)}
                             className="rounded bg-emerald-800 px-3 py-1 text-sm text-white hover:bg-emerald-900"
@@ -74,9 +79,9 @@ export function OrderView({ order }: { order: OrderData }) {
                         &ldquo;{s.evidence.quote}&rdquo; <span className="underline">show me</span>
                       </button>
                     )}
-                    {s.history.length > 1 && (
+                    {earlier.length > 0 && (
                       <p className="mt-1 text-xs text-sky-900">
-                        Earlier: {s.history.slice(0, -1).map((c) => formatValue(field, c.value)).join(', ')}
+                        Earlier: {earlier.join(', ')}
                       </p>
                     )}
                     {s.rejected.map((r, i) => (

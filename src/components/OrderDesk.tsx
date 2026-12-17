@@ -53,7 +53,7 @@ export function OrderDesk({ orders }: { orders: OrderData[] }) {
       <table className="w-full min-w-[44rem] border-collapse text-left text-sm">
         <thead className="text-stone-600">
           <tr>
-            <th className="py-2 pl-2 font-normal">Order</th>
+            <th className="py-2 pl-2">Order</th>
             <th>Customer</th>
             <th>Came in by</th>
             <th>Stage</th>
