@@ -99,4 +99,4 @@ Checking, merging, fitting rules, readiness, chase drafts, the job card and the 
 - `readiness.test.ts`, `chase.test.ts`, `sheetRow.test.ts`, `format.test.ts`
 - `evaluation.test.ts` for the scoring, `fixtures.test.ts` for the demo data, `scenarios.test.ts` for HM-1042 and HM-1043 end to end
 
-`npm test` runs 62 tests across those ten files. They test the code around the AI. They say nothing about how good the AI is; that is what [doc 05](05-how-well-it-works.md) is for.
+`npm test` runs 63 tests across those ten files. They test the code around the AI. They say nothing about how good the AI is; that is what [doc 05](05-how-well-it-works.md) is for.
