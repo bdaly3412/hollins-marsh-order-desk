@@ -1,0 +1,12 @@
+{
+  "orderRef": "HM-1047",
+  "fields": {
+    "widthMm": { "status": "known", "value": 740 },
+    "depthMm": { "status": "known", "value": 460 },
+    "paintColour": { "status": "unclear", "value": null },
+    "stoneTop": { "status": "missing", "value": null },
+    "basin": { "status": "known", "value": "orla-450" },
+    "taps": { "status": "unclear", "value": null },
+    "waste": { "status": "missing", "value": null }
+  }
+}

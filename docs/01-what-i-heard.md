@@ -34,7 +34,7 @@ flowchart TD
 
 These are assumptions, not facts. I'd like Sam to correct them.
 
-- I have no real data. All six customers and conversations are made up by me, so any accuracy number I quote is optimistic.
+- I have no real data. All seven customers and conversations are made up by me, so any accuracy number I quote is optimistic.
 - Messages arrive already grouped by order. Matching a new WhatsApp to the right order is a hard problem and I've skipped it.
 - The catalogue (colours, stones, basins, taps, wastes) is plausible but invented. I've also invented the fitting rules. Sam's real ones will be different.
 - "80% made to measure" means these fields change from order to order: width, depth, paint colour, stone top, basin, taps and waste. That list comes straight from Sam's email.

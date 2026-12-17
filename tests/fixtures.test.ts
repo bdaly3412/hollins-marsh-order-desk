@@ -4,8 +4,8 @@ import { listOrderRefs, loadGolden, loadThread } from '@/lib/orders';
 const refs = listOrderRefs();
 
 describe('demo data', () => {
-  it('has the six demo orders', () => {
-    expect(refs).toEqual(['HM-1041', 'HM-1042', 'HM-1043', 'HM-1044', 'HM-1045', 'HM-1046']);
+  it('has the seven demo orders', () => {
+    expect(refs).toEqual(['HM-1041', 'HM-1042', 'HM-1043', 'HM-1044', 'HM-1045', 'HM-1046', 'HM-1047']);
   });
 
   it.each(refs)('%s: thread is valid and message ids are unique', (ref) => {
