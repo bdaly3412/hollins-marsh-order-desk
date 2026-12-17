@@ -111,7 +111,7 @@ export function OrderView({ order }: { order: OrderData }) {
           {chase && (
             <section>
               <h2 className="mb-3 text-sm font-semibold uppercase tracking-wide text-stone-600">Draft message to send</h2>
-              <textarea readOnly value={chase} rows={chase.split('\n').length + 1} className="w-full rounded-lg border border-stone-300 bg-white p-3 text-sm" />
+              <textarea readOnly value={chase} rows={chase.split('\n').length + 1} className="w-full rounded-lg border border-stone-300 bg-white p-3 text-sm [field-sizing:content]" />
               <div className="mt-2 flex items-center gap-3">
                 <button
                   onClick={async () => {
