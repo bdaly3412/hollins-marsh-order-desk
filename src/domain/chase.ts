@@ -33,14 +33,15 @@ export function draftChase(thread: Thread, spec: Spec, issues: Issue[], signOff 
   if (questions.length === 0) return null;
 
   const firstName = (thread.partner?.contact ?? thread.customer).split(' ')[0];
+  const one = questions.length === 1;
   return [
     `Hi ${firstName},`,
     '',
-    'Thanks for getting in touch. Before I can put the quote together I just need to check a few things:',
+    `Thanks for getting in touch. Before I can put the quote together I just need to check ${one ? 'one thing' : 'a few things'}:`,
     '',
-    ...questions.map((q, i) => `${i + 1}. ${q}`),
+    ...questions.map((q, i) => (one ? q : `${i + 1}. ${q}`)),
     '',
-    "Once I've got these I'll send the quote straight over.",
+    `Once I've got ${one ? 'this' : 'these'} I'll send the quote straight over.`,
     '',
     'Thanks,',
     signOff,

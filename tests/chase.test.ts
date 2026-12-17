@@ -17,6 +17,14 @@ describe('draftChase', () => {
     expect(text.startsWith('Hi Jo,')).toBe(true);
   });
 
+  it('says "one thing", with no numbering, when there is only one question', () => {
+    const spec = specWith({ ...GOOD, widthMm: 550 });
+    const text = draftChase(threadWith([]), spec, checkRules(spec))!;
+    expect(text).toContain('check one thing:');
+    expect(text).toContain("Once I've got this");
+    expect(text).not.toMatch(/^\d+\. /m);
+  });
+
   it("writes to the partner's contact when the order came through a partner", () => {
     const spec = specWith({});
     const thread = threadWith([], { name: 'Studio Fenwick', contact: 'Anna Fenwick' });
